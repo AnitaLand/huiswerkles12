@@ -1,0 +1,126 @@
+body{
+    background-color: pink;
+    color: black;
+}
+/*Koppen*/
+h1,h2,h3,h4,h5,h6{
+     background-color: green;
+     line-height: 1;
+}
+/*header*/
+header{
+background-color: rgb(161, 23, 46);
+width: 100%;
+height: 100px;
+padding: 32px 32px 0 46px;
+font-size: 2em;
+text-align: center
+}
+/*tabelgrootte*/
+table {
+width: 100%; 
+max-width: 600%;
+}
+#th, td {
+  width: 25%; 
+  height: 100px;
+}
+/*cellen*/
+#rij1-1{
+    background-color: rebeccapurple;
+    color: blue;
+    font-size: 2em;
+    text-align: center;
+}
+#rij1-2{
+    background-color: antiquewhite;
+    text-align: center;
+    vertical-align: middle; 
+}
+#rij1-3{
+    background-color: aqua;
+    color: rgb(39, 39, 150);
+    font-size: 2em;
+    text-align: center;
+}
+#rij1-4{
+    background-color: blueviolet;
+    color: blue;
+    text-align: center;
+    vertical-align: middle; 
+}
+#rij2-1{
+    background-color: goldenrod;
+    font-size: 2em;
+    text-align: center;
+}
+#rij2-2{
+    background-color: fuchsia;
+    color: blue;
+    text-align: center;
+    vertical-align: middle; 
+}
+#rij2-3{
+    background-color: hotpink;
+    color: rgb(21, 255, 0);
+    font-size: 2em;
+    text-align: center;    
+}
+#rij2-4{
+    background-color: khaki;
+    text-align: center;
+    vertical-align: middle; 
+}
+#rij3-1{
+    background-color: lavenderblush;
+    color: blue;
+    font-size: 2em;
+    text-align: center;    
+}
+#rij3-2{
+    background-color: maroon;
+    text-align: center;
+    vertical-align: middle; 
+}
+#rij3-3{
+    background-color: mediumseagreen;
+    color: rgb(43, 7, 34);
+    font-size: 2em;
+    text-align: center;    
+}
+#rij3-4{
+    background-color: navy;
+    color: black;
+    text-align: center;
+    vertical-align: middle; 
+}
+#rij4-1{
+    background-color: teal;
+    color: rgb(3, 3, 27);
+    font-size: 2em;
+    text-align: center;    
+}
+#rij4-2{
+    background-color: royalblue;
+    text-align: center;
+    vertical-align: middle; 
+}
+#rij4-3{
+    background-color: rgb(255, 136, 0);
+    color: rgb(255, 0, 64);
+    font-size: 2em;
+    text-align: center;    
+}
+#rij4-4{
+    background-color: rgb(66, 62, 70);
+    text-align: center;
+    vertical-align: middle; 
+}
+/*footer*/
+footer{
+background-color: greenyellow;
+width: 100%;
+height: 100px;
+padding: 32px 32px 0 46px;
+font-size: 2em;padding: 32px 32px 0 46px;
+}
